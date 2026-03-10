@@ -46,4 +46,4 @@ A load and stress testing suite designed to validate backend performance, scalab
 Repository: https://github.com/dotbassa/highway-inventory-stress-test
 
 ## Get in Touch
-- [LinkedIn](www.linkedin.com/in/dotbassa)
+- [LinkedIn](https://www.linkedin.com/in/dotbassa/)
